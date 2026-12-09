@@ -10,33 +10,11 @@ To build this chatbot, we implement a Retrieval-Augmented Generation (RAG) archi
 
 Technologies
 
-Python
-
-LangChain
-
-Cohere API
-
-Retrieval-Augmented Generation (RAG)
-
-PDF and HTML processing
-
-JSON
+Python,
+LangChain,
+Cohere API,
+Retrieval-Augmented Generation (RAG),
+PDF and HTML processing,
+JSON.
 
 
-Project Structure
-
-LibreChat/
-
-├── librechat.py
-
-├── answers.json
-
-├── data/
-
-│   ├── justforfun_persian.pdf
-
-│   └── html/
-
-│       └── ... (179 HTML files)
-
-└── README.md
